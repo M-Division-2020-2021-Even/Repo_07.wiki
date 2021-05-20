@@ -103,7 +103,14 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 
 |S.no|Components/Parts used|Mechanism/Principle identified|Links|
 |----|---------------------|------------------------------|-----|
-|1|
+|1|Arduino Board|Arduino interacts with LED’s, sensors, switches and makes machine to launch a item by one at a time with proper intervals of time|https://www.arduino.cc/en/guide/introduction|
+|2|Speed Regulator |To regulate Speed of the item to be launched|https://www.instructables.com/Use-a-Treadmill-DC-Drive-Motor-and-PWM-Speed-Contr/ |
+|3|Push Button|Used to turn ON/OFF machine(Regulator)|https://www.quisure.com/blog/faq/what-is-the-principle-of-the-push-button-switches |
+|4|DC Motor Wheel|Assist the item to move forward for launching|https://www.youtube.com/watch?v=XPuNRoZUZjc
+|5|High Speed DC motor|Helps in Rotating the item for making it to move for longer distance|https://www.youtube.com/watch?v=v1cHrtoNzZ4|
+|6|Bread board|Used to connect switches, regulators etc|https://www.instructables.com/Breadboard-How-To/ |
+|7|IR sensor|Detects the item|https://robu.in/ir-sensor-working/ |
+|8|LED Light|Used to alter/Blinks when the throwing item is empty.|https://www.fiberlabs.com/glossary/about-led/ |
 
 
 
