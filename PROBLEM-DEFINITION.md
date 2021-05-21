@@ -22,7 +22,7 @@
 |19|What type of cocks is to be launched?|The device must be able to launch both plastic and feather ones.|Function
 |20|Should the machine give indication when cocks are empty?|The device should give signs of empty storage.|Function
 
-## problem definition statement
+## PROBLEM DEFINITION STATEMENT
 Design a semi-automatic, portable Shuttle cock launcher. The device should be capable of functioning in both indoor and outdoor places. The device should be height adjustable so that it can launch different projectiles. The device should way as less weight as it can possible. The device should be built in such a way that it should be user and eco- friendly. The device should not exceed 2ft in length, 2ft in breadth and 6ft in height. It should launch around 6-8 cocks a minute. The device should be capable of launching cock in the  range of 5-10 metres. It should be flexible and should launch at a range of 20-70 degrees up and down. It should be noted that the cost of the device should not exceed 5000 Rs. The device should be equipped with wheels so that it is movable. The device must be able to launch cocks of different materials such as plastic and feather ones. The device should alert/alarm/give hint if the cocks are empty.
 
 
