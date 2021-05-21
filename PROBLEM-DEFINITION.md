@@ -16,8 +16,8 @@
 |13|What maximum distance should the cock cover?|Around 5-10 metres.|Constraint
 |14|At what range of angle should the cock be thrown in up down direction?|Any angle in between 20-70 degrees.|Constraint.
 |15|At what range of angle should the cock be thrown in left right direction?|Any angle in between -150-150 degrees.|Constraint
-|16|What should be overall cost of the device be?|The budget should not exceed 5000Rs.Constraint
-|17|Should the device launch shuttle cock at the different angle of the projectile?|Yes the device should able to launch cocks at different angles|Function
+|16|What should be overall cost of the device be?|The budget should not exceed 5000Rs.|Constraint|
+|17|Should the device launch shuttle cock at the different angle of the projectile?|Yes the device should able to launch cocks at different angles|Function|
 |18|Is the machine movable?|Yes the device must be equipped with wheels.|Function
 |19|What type of cocks is to be launched?|The device must be able to launch both plastic and feather ones.|Function
 |20|Should the machine give indication when cocks are empty?|The device should give signs of empty storage.|Function
