@@ -9,7 +9,7 @@ Although there are very developed launchers/throwing devices that solve some pro
 ## EXISTING SOLUTIONS FOR SHUTTLE COCK LAUNCHING DEVICE
 
 ### #1.
-![](https://www.siboasi.com/uploads/708dae21.jpg)
+![](https://www.siboasi.com/uploads/708dae21.jpg![](roller%20machine))
 
 A shuttlecock launching apparatus comprising:
 a shuttlecock storage;
@@ -63,7 +63,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 
 ## SOME DIY PROJECTS
 ## #1.
-![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_1280.jpg)
+![](https://64.media.tumblr.com/9af24814b159b4e2b7a64ec68c1ddc73/tumblr_pl2q6jWMdc1wkec1jo1_400.jpg)
 
 ## #2.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcTmJ1y-GqvxhOXVQxhglKRlxzK_5uke407g&usqp=CAU)
@@ -115,13 +115,9 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 ## HINTS AND IDEAS FOR THROWING MACHINE
 
 ### 1.Two Roller Arrangement.
-![Roller part]((https://www.google.com/url?sa=i&url=http%3A%2F%2Fijltet.org%2Fwp-content%2Fuploads%2F2014%2F05%2F24.pdf&psig=AOvVaw0QvNuEGmDh0tb2b3rhNk1e&ust=1621692912779000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCQ4qb72vACFQAAAAAdAAAAABAJ))
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyetq-NrmviUr8wI33d5EC7cA2yMeuQp819YtdRdxwYrcc2OKN9HmgtXvc2EV3Avx794Q&usqp=CAU)
 
 
-
-
-
- 
 
  
 
