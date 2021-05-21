@@ -120,6 +120,47 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 
 The toy which is chosen for launch for an example a shuttlecock or a tennis ball  sent in between them. Those rollers will be rotating in such a fashion that they suck the ball in and projects out with a great force.
 
+### 2. Speed Controller.
+![3 2](https://user-images.githubusercontent.com/83876602/119165703-64cf8f00-ba7b-11eb-8719-f93297723694.jpg)
+
+This device takes the input from the battery and sends it to the motors used in the model as programmed .The speed is programmed based on various activities for example to shoot/launch the motor should be in its maximum working condition.
+
+### 3. Rotatable Neck.
+![4 1](https://user-images.githubusercontent.com/83876602/119165813-86c91180-ba7b-11eb-8309-aba946b0938b.jpg)
+
+This type of flexible arrangement is required in the machine to launch/project the toy according to our requirements. In simple words it helps us to get the toy in desired projectile. We can rotate the neck and keep it with at a suitable angle to get a required range. To obtain maximum range it should be at 45 degrees.
+
+![5 1](https://user-images.githubusercontent.com/83876602/119165901-a6603a00-ba7b-11eb-8771-5c8d736572bf.jpg)
+
+### 4. Snooker Type Launcher.
+![6 1](https://user-images.githubusercontent.com/83876602/119165971-b8da7380-ba7b-11eb-8e07-2c99af4ba370.jpg)
+
+Here the toy(specifically the ball) is kept at the end of the long tube. In the same there will a stick which is connected elastically in such a way that when it is pulled in the opposite way of projectile using motors for some distance the elastic force generated pushes the stick and the stick hits the ball with greater force and the ball project forwards.
+
+### 5. Catapault Launching.
+
+![7 1](https://user-images.githubusercontent.com/83876602/119166022-c5f76280-ba7b-11eb-8583-35d761d82125.jpg)
+
+Here the ball place in a bowl like structure which is connected by an arm. The arm at the end tied a elastic band or a spring which produces elastic force when it is pulled opposite direction of required projectile. Here elastic force and centrifugal force are in action during the procedure. The ball looses it's contact with the bowl like structure and goes swiftly in the air like a projectile.
+
+
+## COMPONENTS REQUIRED.
+1.Speed controller                                                              250-350 Rs
+2.PMDC motors(4-5pieces)        100-150Rs for             400-800Rs
+                                                         each piece
+3.Wheels(4-6pieces).                    20-40Rs for                80-250Rs
+                                                          each piece
+4.Battery(2000-3000mah)                                                 800-1200Rs
+5.Arduino board                                                                  400-700Rs
+6.Stepper motor                                                                 250-300Rs
+7.Buck converter                                                                150-200Rs
+8.Wires                                                                                 100-150Rs
+9.Thermocol sheet                                                             150-200Rs
+10.start/stop button(2 pieces)                                         40-50Rs
+11.LCD screen                                                                    200-400Rs
+12.Microcontroller                                                             100-200Rs
+
+### Overall estimated cost for the project                          2920-4800Rs
  
 
 
