@@ -145,22 +145,21 @@ Here the ball place in a bowl like structure which is connected by an arm. The a
 
 
 ## COMPONENTS REQUIRED.
-1.Speed controller                                                              250-350 Rs
-2.PMDC motors(4-5pieces)        100-150Rs for             400-800Rs
-                                                         each piece
-3.Wheels(4-6pieces).                    20-40Rs for                80-250Rs
-                                                          each piece
-4.Battery(2000-3000mah)                                                 800-1200Rs
-5.Arduino board                                                                  400-700Rs
-6.Stepper motor                                                                 250-300Rs
-7.Buck converter                                                                150-200Rs
-8.Wires                                                                                 100-150Rs
-9.Thermocol sheet                                                             150-200Rs
-10.start/stop button(2 pieces)                                         40-50Rs
-11.LCD screen                                                                    200-400Rs
-12.Microcontroller                                                             100-200Rs
-
-### Overall estimated cost for the project                          2920-4800Rs
+|SL.NO|COMPONENTS|COST|
+|-----|----------|----|
+|1.|Speed controller|250-350 Rs|
+|2.|PMDC motors(4-5pieces)|400-800Rs|
+|3.|Wheels(4-6pieces)|80-250Rs|
+|4.|Battery(2000-3000mah)|800-1200Rs|
+|5.|Arduino board|400-700Rs|
+|6.|Stepper motor|250-300Rs|
+|7.|Buck converter|150-200Rs|
+|8.|Wires|100-150Rs|
+|9.|Thermocol sheet|150-200Rs|
+|10.|start/stop button(2 pieces)|40-50Rs|
+|11.|LCD screen|200-400Rs|
+|12.|Microcontroller|100-200Rs|
+||**Overall estimated cost for the project**|**2920-4800Rs**|
  
 
 
