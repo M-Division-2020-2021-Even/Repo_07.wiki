@@ -112,6 +112,11 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 |7|IR sensor|Detects the item|https://robu.in/ir-sensor-working/ |
 |8|LED Light|Used to alter/Blinks when the throwing item is empty.|https://www.fiberlabs.com/glossary/about-led/ |
 
+## HINTS AND IDEAS FOR THROWING MACHINE
+
+### 1.Two Roller Arrangement.
+![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fijltet.org%2Fwp-content%2Fuploads%2F2014%2F05%2F24.pdf&psig=AOvVaw0QvNuEGmDh0tb2b3rhNk1e&ust=1621692912779000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCQ4qb72vACFQAAAAAdAAAAABAJ)
+
 
 
 
