@@ -118,6 +118,7 @@ https://www.google.com/url?sa=t&source=web&rct=j&url=https://patents.google.com/
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyetq-NrmviUr8wI33d5EC7cA2yMeuQp819YtdRdxwYrcc2OKN9HmgtXvc2EV3Avx794Q&usqp=CAU)
 ![](https://user-images.githubusercontent.com/83876602/119160543-08b63c00-ba76-11eb-82c0-e278c794486a.jpg)
 
+The toy which is chosen for launch for an example a shuttlecock or a tennis ball  sent in between them. Those rollers will be rotating in such a fashion that they suck the ball in and projects out with a great force.
 
  
 
