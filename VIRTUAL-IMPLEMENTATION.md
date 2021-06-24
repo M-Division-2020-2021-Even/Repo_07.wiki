@@ -59,7 +59,10 @@
 
 ### Final
 
-![Final_Shuttle](https://user-images.githubusercontent.com/83876602/123248422-894cda00-d505-11eb-8a49-b2a79465da4e.png)                                                                      Shuttle cock machine final Drawing
+
+![Final_Nice](https://user-images.githubusercontent.com/83876602/123252512-fd897c80-d509-11eb-90b1-e8b945cf03f9.png)
+
+Shuttle cock machine final Drawing
 
 # **Circuit Drawings**
 
