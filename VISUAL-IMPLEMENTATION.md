@@ -1,3 +1,18 @@
+# **Flow charts**
+
+### 1.Notification Unit
+
+![Notifi](https://user-images.githubusercontent.com/83876602/123247670-c369ac00-d504-11eb-9652-e3140e1cb11f.png)
+
+### 2.Handling Unit
+
+![Launch](https://user-images.githubusercontent.com/83876602/123247694-c9f82380-d504-11eb-8a76-0e8bfdf3e3d9.png)
+
+### 3.Launching Unit
+
+![Handle](https://user-images.githubusercontent.com/83876602/123247720-cebcd780-d504-11eb-96a0-abcf4216fd1a.png)
+
+
 # **Part Drawings**
 
 ### 1.clamp
@@ -28,8 +43,10 @@
 
 ![holder](https://user-images.githubusercontent.com/83578582/123250493-bd28ff00-d507-11eb-9294-d217f6731599.png)
 
-
 ###8.Main Machine Support
+
+![cuboid](https://user-images.githubusercontent.com/83578582/123250768-13963d80-d508-11eb-849f-85a5968698aa.png)
+
 
 
 
