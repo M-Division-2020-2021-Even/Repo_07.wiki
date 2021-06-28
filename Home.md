@@ -1,4 +1,5 @@
-Welcome to the Repo_07 wiki!
+## Welcome to the Repo_07 wiki!
+## Welcome to Team No. 7 
 
 # TEAM MEMBERS
 
